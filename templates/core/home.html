@@ -1,0 +1,350 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="position-relative overflow-hidden"
+    style="background: linear-gradient(135deg, #f0fdfa 0%, #ffffff 100%); padding: 120px 0 100px;">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6 mb-5 mb-lg-0">
+                <div class="mb-4">
+                    <span class="badge rounded-pill px-4 py-2 fw-bold"
+                        style="background: rgba(0, 196, 204, 0.1); color: var(--primary-color); font-size: 0.9rem;">
+                        <i class="fas fa-rocket me-2"></i>PRODUCTIVITY MADE SIMPLE
+                    </span>
+                </div>
+                <h1 class="display-2 fw-bold mb-4" style="line-height: 1.1;">
+                    Organize your life with
+                    <span
+                        style="background: linear-gradient(120deg, #00C4CC 0%, #0891b2 100%); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent;">
+                        CheckBuddy
+                    </span>
+                </h1>
+                <p class="lead text-muted mb-5" style="font-size: 1.3rem;">
+                    The ultimate task management platform that helps you stay organized, collaborate with your team, and
+                    achieve your goals faster.
+                </p>
+                <div class="d-flex gap-3 flex-wrap mb-4">
+                    <a href="{% url 'signup' %}" class="btn btn-primary btn-lg rounded-pill shadow-sm fw-bold"
+                        style="width: 220px;">
+                        Get Started Free
+                    </a>
+                    <a href="{% url 'features' %}" class="btn btn-primary btn-lg rounded-pill shadow-sm fw-bold"
+                        style="width: 220px;">
+                        Explore Features
+                    </a>
+                </div>
+                <div class="d-flex align-items-center gap-4 text-muted small">
+                    <div class="d-flex align-items-center">
+                        <i class="fas fa-check-circle text-primary me-2"></i>
+                        <span>Free forever</span>
+                    </div>
+                    <div class="d-flex align-items-center">
+                        <i class="fas fa-check-circle text-primary me-2"></i>
+                        <span>No credit card required</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="position-relative">
+                    <img src="{% static 'images/home1.png' %}" class="img-fluid rounded-4 shadow-lg"
+                        alt="CheckBuddy Dashboard" style="border: 8px solid white;">
+                    <!-- Floating card 1 -->
+                    <div class="position-absolute bg-white rounded-4 shadow-lg p-3 d-none d-lg-block"
+                        style="top: 10%; left: -5%; max-width: 200px; animation: float 3s ease-in-out infinite;">
+                        <div class="d-flex align-items-center gap-2 mb-2">
+                            <div class="bg-success rounded-circle" style="width: 12px; height: 12px;"></div>
+                            <small class="fw-bold">Task Completed!</small>
+                        </div>
+                        <small class="text-muted">Design homepage mockup</small>
+                    </div>
+                    <!-- Floating card 2 -->
+                    <div class="position-absolute bg-white rounded-4 shadow-lg p-3 d-none d-lg-block"
+                        style="bottom: 15%; right: -5%; max-width: 180px; animation: float 3s ease-in-out infinite 1.5s;">
+                        <div class="d-flex align-items-center gap-2 mb-2">
+                            <i class="fas fa-users text-primary"></i>
+                            <small class="fw-bold">3 Team Members</small>
+                        </div>
+                        <small class="text-muted">Working on this project</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Decorative blobs -->
+    <div class="position-absolute"
+        style="top: 15%; right: 10%; width: 150px; height: 150px; background: var(--primary-color); opacity: 0.05; border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; filter: blur(30px);">
+    </div>
+    <div class="position-absolute"
+        style="bottom: 20%; left: 5%; width: 200px; height: 200px; background: #FFD166; opacity: 0.05; border-radius: 70% 30% 30% 70% / 60% 40% 60% 40%; filter: blur(30px);">
+    </div>
+</section>
+
+<!-- Stats Section -->
+<section class="py-5 bg-white">
+    <div class="container py-4">
+        <div class="row text-center g-4">
+            <div class="col-6 col-md-3">
+                <h3 class="display-5 fw-bold text-primary mb-2">10K+</h3>
+                <p class="text-muted mb-0">Active Users</p>
+            </div>
+            <div class="col-6 col-md-3">
+                <h3 class="display-5 fw-bold text-primary mb-2">50K+</h3>
+                <p class="text-muted mb-0">Tasks Completed</p>
+            </div>
+            <div class="col-6 col-md-3">
+                <h3 class="display-5 fw-bold text-primary mb-2">99.9%</h3>
+                <p class="text-muted mb-0">Uptime</p>
+            </div>
+            <div class="col-6 col-md-3">
+                <h3 class="display-5 fw-bold text-primary mb-2">4.9/5</h3>
+                <p class="text-muted mb-0">User Rating</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Overview -->
+<section class="py-5 bg-light">
+    <div class="container py-5">
+        <div class="text-center mb-5">
+            <span class="badge rounded-pill px-4 py-2 fw-bold mb-3"
+                style="background: rgba(0, 196, 204, 0.1); color: var(--primary-color);">
+                FEATURES
+            </span>
+            <h2 class="display-4 fw-bold mb-3">Everything you need to succeed</h2>
+            <p class="lead text-muted">Powerful features designed to boost your productivity</p>
+        </div>
+
+        <div class="row g-4">
+            <!-- Feature 1 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="text-center h-100 p-4">
+                    <div class="d-inline-flex align-items-center justify-content-center rounded-4 mb-4 p-3"
+                        style="background: linear-gradient(135deg, #ccfbf1 0%, #99f6e4 100%); width: 80px; height: 80px;">
+                        <i class="fas fa-tasks fa-2x" style="color: #0f766e;"></i>
+                    </div>
+                    <h4 class="fw-bold mb-3">Task Management</h4>
+                    <p class="text-muted">Create, organize, and prioritize tasks with ease</p>
+                </div>
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="text-center h-100 p-4">
+                    <div class="d-inline-flex align-items-center justify-content-center rounded-4 mb-4 p-3"
+                        style="background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%); width: 80px; height: 80px;">
+                        <i class="fas fa-users fa-2x" style="color: #1e40af;"></i>
+                    </div>
+                    <h4 class="fw-bold mb-3">Team Collaboration</h4>
+                    <p class="text-muted">Work together seamlessly with your team</p>
+                </div>
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="text-center h-100 p-4">
+                    <div class="d-inline-flex align-items-center justify-content-center rounded-4 mb-4 p-3"
+                        style="background: linear-gradient(135deg, #f3e8ff 0%, #e9d5ff 100%); width: 80px; height: 80px;">
+                        <i class="fas fa-bell fa-2x" style="color: #7e22ce;"></i>
+                    </div>
+                    <h4 class="fw-bold mb-3">Smart Reminders</h4>
+                    <p class="text-muted">Never miss a deadline with intelligent alerts</p>
+                </div>
+            </div>
+
+            <!-- Feature 4 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="text-center h-100 p-4">
+                    <div class="d-inline-flex align-items-center justify-content-center rounded-4 mb-4 p-3"
+                        style="background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%); width: 80px; height: 80px;">
+                        <i class="fas fa-chart-line fa-2x" style="color: #92400e;"></i>
+                    </div>
+                    <h4 class="fw-bold mb-3">Progress Analytics</h4>
+                    <p class="text-muted">Track your productivity and achievements</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-5">
+            <a href="{% url 'features' %}" class="btn btn-primary btn-lg px-5 rounded-pill fw-bold">
+                View All Features <i class="fas fa-arrow-right ms-2"></i>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- How It Works -->
+<section class="py-5">
+    <div class="container py-5">
+        <div class="text-center mb-5">
+            <span class="badge rounded-pill px-4 py-2 fw-bold mb-3"
+                style="background: rgba(0, 196, 204, 0.1); color: var(--primary-color);">
+                HOW IT WORKS
+            </span>
+            <h2 class="display-4 fw-bold mb-3">Get started in 3 simple steps</h2>
+            <p class="lead text-muted">Start organizing your tasks in minutes</p>
+        </div>
+
+        <div class="row g-5">
+            <div class="col-md-4">
+                <div class="text-center">
+                    <div class="position-relative d-inline-block mb-4">
+                        <div class="rounded-circle d-flex align-items-center justify-content-center mx-auto"
+                            style="width: 100px; height: 100px; background: linear-gradient(135deg, var(--primary-color) 0%, #0891b2 100%);">
+                            <span class="display-4 fw-bold text-white">1</span>
+                        </div>
+                    </div>
+                    <h4 class="fw-bold mb-3">Sign Up Free</h4>
+                    <p class="text-muted">Create your account in seconds. No credit card required.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="text-center">
+                    <div class="position-relative d-inline-block mb-4">
+                        <div class="rounded-circle d-flex align-items-center justify-content-center mx-auto"
+                            style="width: 100px; height: 100px; background: linear-gradient(135deg, var(--primary-color) 0%, #0891b2 100%);">
+                            <span class="display-4 fw-bold text-white">2</span>
+                        </div>
+                    </div>
+                    <h4 class="fw-bold mb-3">Add Your Tasks</h4>
+                    <p class="text-muted">Start adding tasks and organizing them into projects.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="text-center">
+                    <div class="position-relative d-inline-block mb-4">
+                        <div class="rounded-circle d-flex align-items-center justify-content-center mx-auto"
+                            style="width: 100px; height: 100px; background: linear-gradient(135deg, var(--primary-color) 0%, #0891b2 100%);">
+                            <span class="display-4 fw-bold text-white">3</span>
+                        </div>
+                    </div>
+                    <h4 class="fw-bold mb-3">Get Things Done</h4>
+                    <p class="text-muted">Stay organized and accomplish your goals efficiently.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Meet Our Team Section -->
+<section class="py-5 bg-light bg-opacity-50">
+    <div class="container py-5">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+                <span class="badge rounded-pill px-4 py-2 fw-bold mb-3"
+                    style="background: rgba(0, 196, 204, 0.1); color: var(--primary-color);">
+                    OUR TEAM
+                </span>
+                <h2 class="display-4 fw-bold mb-4">Built by people who care</h2>
+                <p class="lead text-muted mb-4">
+                    CheckBuddy is created by a passionate team of developers, designers, and productivity enthusiasts
+                    who believe in making task management simple and effective.
+                </p>
+                <p class="text-muted mb-4">
+                    We're dedicated to building tools that help you focus on what matters most. Our diverse team brings
+                    together expertise in software development, user experience design, and productivity methodologies.
+                </p>
+                <a href="{% url 'about' %}" class="btn btn-primary btn-lg rounded-pill px-5 fw-bold">
+                    Meet the Team <i class="fas fa-arrow-right ms-2"></i>
+                </a>
+            </div>
+            <div class="col-lg-6">
+                <div class="row g-3">
+                    <div class="col-6">
+                        <div class="card border-0 shadow-sm rounded-4 p-3 text-center">
+                            <div class="mb-3">
+                                <div class="rounded-circle mx-auto d-flex align-items-center justify-content-center"
+                                    style="width: 80px; height: 80px; background: linear-gradient(135deg, #ccfbf1 0%, #99f6e4 100%);">
+                                    <i class="fas fa-users fa-2x" style="color: #0f766e;"></i>
+                                </div>
+                            </div>
+                            <h5 class="fw-bold mb-2">5+</h5>
+                            <p class="text-muted small mb-0">Team Members</p>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="card border-0 shadow-sm rounded-4 p-3 text-center">
+                            <div class="mb-3">
+                                <div class="rounded-circle mx-auto d-flex align-items-center justify-content-center"
+                                    style="width: 80px; height: 80px; background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);">
+                                    <i class="fas fa-code fa-2x" style="color: #1e40af;"></i>
+                                </div>
+                            </div>
+                            <h5 class="fw-bold mb-2">10+</h5>
+                            <p class="text-muted small mb-0">Years Experience</p>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="card border-0 shadow-sm rounded-4 p-3 text-center">
+                            <div class="mb-3">
+                                <div class="rounded-circle mx-auto d-flex align-items-center justify-content-center"
+                                    style="width: 80px; height: 80px; background: linear-gradient(135deg, #f3e8ff 0%, #e9d5ff 100%);">
+                                    <i class="fas fa-heart fa-2x" style="color: #7e22ce;"></i>
+                                </div>
+                            </div>
+                            <h5 class="fw-bold mb-2">100%</h5>
+                            <p class="text-muted small mb-0">User-Focused</p>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="card border-0 shadow-sm rounded-4 p-3 text-center">
+                            <div class="mb-3">
+                                <div class="rounded-circle mx-auto d-flex align-items-center justify-content-center"
+                                    style="width: 80px; height: 80px; background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);">
+                                    <i class="fas fa-rocket fa-2x" style="color: #92400e;"></i>
+                                </div>
+                            </div>
+                            <h5 class="fw-bold mb-2">24/7</h5>
+                            <p class="text-muted small mb-0">Dedicated Support</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="py-5 mb-5">
+    <div class="container">
+        <div class="rounded-5 p-5 text-center position-relative overflow-hidden"
+            style="background: linear-gradient(135deg, var(--primary-color) 0%, #0891b2 100%);">
+            <div class="position-relative" style="z-index: 2;">
+                <h2 class="display-4 fw-bold text-white mb-4">Ready to boost your productivity?</h2>
+                <p class="lead text-white mb-5 opacity-90">Join thousands of users who trust CheckBuddy to manage their
+                    tasks.</p>
+                <a href="{% url 'signup' %}" class="btn btn-light btn-lg px-5 rounded-pill fw-bold shadow-sm"
+                    style="color: var(--primary-color);">
+                    Start Free Today <i class="fas fa-arrow-right ms-2"></i>
+                </a>
+            </div>
+
+            <!-- Decorative circles -->
+            <div class="position-absolute rounded-circle"
+                style="top: -80px; right: -80px; width: 250px; height: 250px; background: rgba(255,255,255,0.1);"></div>
+            <div class="position-absolute rounded-circle"
+                style="bottom: -100px; left: -100px; width: 350px; height: 350px; background: rgba(255,255,255,0.1);">
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    @keyframes float {
+
+        0%,
+        100% {
+            transform: translateY(0px);
+        }
+
+        50% {
+            transform: translateY(-20px);
+        }
+    }
+</style>
+{% endblock %}

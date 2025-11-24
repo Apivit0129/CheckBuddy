@@ -1,0 +1,257 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<!-- Hero Section with Search -->
+<section class="position-relative overflow-hidden"
+    style="background: linear-gradient(135deg, #f0fdfa 0%, #e0f2fe 100%); padding: 80px 0;">
+    <div class="container">
+        <div class="text-center mb-5">
+            <span class="badge rounded-pill px-4 py-2 fw-bold mb-3"
+                style="background: rgba(0, 196, 204, 0.1); color: var(--primary-color);">
+                <i class="fas fa-question-circle me-2"></i>SUPPORT CENTER
+            </span>
+            <h1 class="display-3 fw-bold mb-4">How can we help you?</h1>
+            <p class="lead text-muted mb-5">Search our knowledge base or get in touch with our support team</p>
+
+            <!-- Modern Search Bar -->
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="position-relative">
+                        <i class="fas fa-search position-absolute text-muted"
+                            style="left: 24px; top: 50%; transform: translateY(-50%); font-size: 1.2rem; z-index: 10;"></i>
+                        <input type="text"
+                            class="form-control form-control-lg border-0 shadow-lg rounded-pill ps-5 pe-5"
+                            placeholder="Search for help articles..."
+                            style="padding: 1.2rem 5.5rem 1.2rem 3.5rem; font-size: 1.1rem;">
+                        <button class="btn btn-primary position-absolute rounded-pill px-4 fw-bold"
+                            style="right: 8px; top: 50%; transform: translateY(-50%); padding: 0.7rem 2rem;">
+                            Search
+                        </button>
+                    </div>
+                    <p class="text-muted small mt-3">
+                        <i class="fas fa-lightbulb me-1"></i>
+                        Popular searches: <a href="#" class="text-decoration-none">Reset password</a>,
+                        <a href="#" class="text-decoration-none">Billing</a>,
+                        <a href="#" class="text-decoration-none">Getting started</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Decorative elements -->
+    <div class="position-absolute"
+        style="top: 10%; right: 5%; width: 100px; height: 100px; background: var(--primary-color); opacity: 0.05; border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; filter: blur(20px);">
+    </div>
+    <div class="position-absolute"
+        style="bottom: 10%; left: 5%; width: 150px; height: 150px; background: #FFD166; opacity: 0.05; border-radius: 70% 30% 30% 70% / 60% 40% 60% 40%; filter: blur(20px);">
+    </div>
+</section>
+
+<!-- Quick Help Cards -->
+<section class="py-5">
+    <div class="container py-4">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold display-6 mb-3">Quick Help</h2>
+            <p class="text-muted">Choose a category to find the help you need</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-3">
+                <div class="card border-0 shadow-sm rounded-4 h-100 text-center p-4 hover-card">
+                    <div class="card-body">
+                        <div class="d-inline-flex align-items-center justify-content-center rounded-4 mb-4 p-3"
+                            style="background: linear-gradient(135deg, #ccfbf1 0%, #99f6e4 100%); width: 70px; height: 70px;">
+                            <i class="fas fa-book fa-2x" style="color: #0f766e;"></i>
+                        </div>
+                        <h5 class="fw-bold mb-3">Documentation</h5>
+                        <p class="text-muted small mb-4">Detailed guides and tutorials to help you get started</p>
+                        <a href="#" class="btn btn-outline-primary rounded-pill btn-sm">Browse Guides</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card border-0 shadow-sm rounded-4 h-100 text-center p-4 hover-card">
+                    <div class="card-body">
+                        <div class="d-inline-flex align-items-center justify-content-center rounded-4 mb-4 p-3"
+                            style="background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%); width: 70px; height: 70px;">
+                            <i class="fas fa-video fa-2x" style="color: #1e40af;"></i>
+                        </div>
+                        <h5 class="fw-bold mb-3">Video Tutorials</h5>
+                        <p class="text-muted small mb-4">Watch step-by-step video guides and walkthroughs</p>
+                        <a href="#" class="btn btn-outline-primary rounded-pill btn-sm">Watch Videos</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card border-0 shadow-sm rounded-4 h-100 text-center p-4 hover-card">
+                    <div class="card-body">
+                        <div class="d-inline-flex align-items-center justify-content-center rounded-4 mb-4 p-3"
+                            style="background: linear-gradient(135deg, #f3e8ff 0%, #e9d5ff 100%); width: 70px; height: 70px;">
+                            <i class="fas fa-comments fa-2x" style="color: #7e22ce;"></i>
+                        </div>
+                        <h5 class="fw-bold mb-3">Community</h5>
+                        <p class="text-muted small mb-4">Connect with other users and share tips</p>
+                        <a href="#" class="btn btn-outline-primary rounded-pill btn-sm">Join Forum</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card border-0 shadow-sm rounded-4 h-100 text-center p-4 hover-card">
+                    <div class="card-body">
+                        <div class="d-inline-flex align-items-center justify-content-center rounded-4 mb-4 p-3"
+                            style="background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%); width: 70px; height: 70px;">
+                            <i class="fas fa-headset fa-2x" style="color: #92400e;"></i>
+                        </div>
+                        <h5 class="fw-bold mb-3">Contact Us</h5>
+                        <p class="text-muted small mb-4">Get in touch with our support team directly</p>
+                        <a href="#" class="btn btn-outline-primary rounded-pill btn-sm">Email Support</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="py-5 bg-light">
+    <div class="container py-4">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold display-6 mb-3">Frequently Asked Questions</h2>
+            <p class="text-muted">Find quick answers to common questions</p>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="accordion shadow-sm rounded-4 overflow-hidden border-0" id="faqAccordion">
+                    <div class="accordion-item border-0 border-bottom">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button fw-bold bg-white" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#faq1">
+                                <i class="fas fa-question-circle text-primary me-3"></i>
+                                How do I reset my password?
+                            </button>
+                        </h2>
+                        <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body bg-white">
+                                You can reset your password by clicking on the "Forgot Password" link on the login page.
+                                Follow the instructions sent to your email to create a new password.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item border-0 border-bottom">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-bold bg-white" type="button"
+                                data-bs-toggle="collapse" data-bs-target="#faq2">
+                                <i class="fas fa-question-circle text-primary me-3"></i>
+                                Is CheckBuddy free to use?
+                            </button>
+                        </h2>
+                        <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body bg-white">
+                                Yes! CheckBuddy has a generous free plan that includes all essential features. We also
+                                offer
+                                a Pro plan for power users with advanced features and unlimited storage.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item border-0 border-bottom">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-bold bg-white" type="button"
+                                data-bs-toggle="collapse" data-bs-target="#faq3">
+                                <i class="fas fa-question-circle text-primary me-3"></i>
+                                Can I share tasks with my team?
+                            </button>
+                        </h2>
+                        <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body bg-white">
+                                Absolutely! You can invite team members to collaborate on projects and tasks in
+                                real-time.
+                                Simply create a project and add team members by email.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item border-0 border-bottom">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-bold bg-white" type="button"
+                                data-bs-toggle="collapse" data-bs-target="#faq4">
+                                <i class="fas fa-question-circle text-primary me-3"></i>
+                                How do I upgrade to Pro?
+                            </button>
+                        </h2>
+                        <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body bg-white">
+                                You can upgrade to Pro from your account settings. Go to Settings > Billing and choose
+                                the Pro plan. We accept all major credit cards and offer monthly or annual billing.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item border-0">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-bold bg-white" type="button"
+                                data-bs-toggle="collapse" data-bs-target="#faq5">
+                                <i class="fas fa-question-circle text-primary me-3"></i>
+                                Is my data secure?
+                            </button>
+                        </h2>
+                        <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body bg-white">
+                                Yes! We take security seriously. All data is encrypted in transit and at rest. We use
+                                enterprise-grade security measures and comply with industry standards to protect your
+                                information.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact CTA -->
+<section class="py-5">
+    <div class="container py-4">
+        <div class="rounded-5 p-5 text-center position-relative overflow-hidden"
+            style="background: linear-gradient(135deg, var(--primary-color) 0%, #0891b2 100%);">
+            <div class="position-relative" style="z-index: 2;">
+                <h2 class="display-5 fw-bold text-white mb-4">Still need help?</h2>
+                <p class="lead text-white mb-4 opacity-90">Our support team is here to assist you</p>
+                <div class="d-flex gap-3 justify-content-center flex-wrap">
+                    <a href="#" class="btn btn-light btn-lg px-5 rounded-pill fw-bold"
+                        style="color: var(--primary-color);">
+                        <i class="fas fa-envelope me-2"></i>Email Support
+                    </a>
+                    <a href="#" class="btn btn-outline-light btn-lg px-5 rounded-pill fw-bold">
+                        <i class="fas fa-comments me-2"></i>Live Chat
+                    </a>
+                </div>
+            </div>
+
+            <!-- Decorative circles -->
+            <div class="position-absolute rounded-circle"
+                style="top: -50px; right: -50px; width: 200px; height: 200px; background: rgba(255,255,255,0.1);"></div>
+            <div class="position-absolute rounded-circle"
+                style="bottom: -80px; left: -80px; width: 300px; height: 300px; background: rgba(255,255,255,0.1);">
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    .hover-card {
+        transition: all 0.3s ease;
+    }
+
+    .hover-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 1rem 3rem rgba(0, 0, 0, .15) !important;
+    }
+</style>
+{% endblock %}

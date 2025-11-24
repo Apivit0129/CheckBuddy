@@ -1,0 +1,154 @@
+{% extends 'base.html' %}
+
+{% block title %}Create Project - CheckBuddy{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<div class="py-4" style="background: linear-gradient(135deg, #f0fdfa 0%, #e0f2fe 100%);">
+    <div class="container">
+        <div class="d-flex align-items-center">
+            <a href="{% url 'dashboard' %}" class="btn btn-link text-muted p-0 me-3">
+                <i class="fas fa-arrow-left fa-lg"></i>
+            </a>
+            <div>
+                <h2 class="fw-bold mb-1">
+                    <i class="fas fa-folder-plus me-2" style="color: var(--primary-color);"></i>
+                    Create New Project
+                </h2>
+                <p class="text-muted mb-0">Start a new project to organize your tasks</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <div class="card border-0 shadow-sm rounded-4">
+                <div class="card-body p-4 p-md-5">
+                    <form method="post">
+                        {% csrf_token %}
+
+                        <!-- Project Name -->
+                        <div class="mb-4">
+                            <label for="{{ form.name.id_for_label }}" class="form-label fw-semibold">
+                                <i class="fas fa-folder me-2 text-primary"></i>Project Name
+                                <span class="text-danger">*</span>
+                            </label>
+                            {{ form.name }}
+                            {% if form.name.errors %}
+                            <div class="text-danger small mt-1">{{ form.name.errors }}</div>
+                            {% endif %}
+                            <small class="text-muted">Choose a memorable name for your project</small>
+                        </div>
+
+                        <!-- Description -->
+                        <div class="mb-4">
+                            <label for="{{ form.description.id_for_label }}" class="form-label fw-semibold">
+                                <i class="fas fa-align-left me-2 text-primary"></i>Description
+                            </label>
+                            {{ form.description }}
+                            <small class="text-muted">Describe the project's goals, scope, and objectives</small>
+                        </div>
+
+                        <!-- Info Box -->
+                        <div class="alert border-0 rounded-3 mb-4"
+                            style="background: linear-gradient(135deg, #f3e8ff 0%, #e9d5ff 100%);">
+                            <div class="d-flex align-items-start">
+                                <i class="fas fa-rocket me-3 mt-1" style="color: #7e22ce;"></i>
+                                <div>
+                                    <strong style="color: #7e22ce;">Getting Started:</strong>
+                                    <p class="mb-0 small text-muted">After creating your project, you can add tasks, set
+                                        milestones, and track progress all in one place!</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+                            <a href="{% url 'dashboard' %}" class="btn btn-outline-secondary rounded-pill px-4">
+                                <i class="fas fa-times me-2"></i>Cancel
+                            </a>
+                            <button type="submit" class="btn btn-primary rounded-pill px-5 shadow-sm">
+                                <i class="fas fa-check me-2"></i>Create Project
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Project Benefits -->
+            <div class="row g-3 mt-4">
+                <div class="col-md-6">
+                    <div class="card border-0 shadow-sm rounded-3 h-100">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-start">
+                                <div class="rounded-3 p-3 me-3"
+                                    style="background: linear-gradient(135deg, #ccfbf1 0%, #99f6e4 100%);">
+                                    <i class="fas fa-layer-group fa-2x" style="color: #0f766e;"></i>
+                                </div>
+                                <div>
+                                    <h6 class="fw-bold mb-2">Organize Tasks</h6>
+                                    <p class="text-muted small mb-0">Group related tasks together for better
+                                        organization and easier tracking</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card border-0 shadow-sm rounded-3 h-100">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-start">
+                                <div class="rounded-3 p-3 me-3"
+                                    style="background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);">
+                                    <i class="fas fa-chart-line fa-2x" style="color: #1e40af;"></i>
+                                </div>
+                                <div>
+                                    <h6 class="fw-bold mb-2">Track Progress</h6>
+                                    <p class="text-muted small mb-0">Monitor your project's progress and see completion
+                                        rates at a glance</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card border-0 shadow-sm rounded-3 h-100">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-start">
+                                <div class="rounded-3 p-3 me-3"
+                                    style="background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);">
+                                    <i class="fas fa-users fa-2x" style="color: #92400e;"></i>
+                                </div>
+                                <div>
+                                    <h6 class="fw-bold mb-2">Collaborate</h6>
+                                    <p class="text-muted small mb-0">Work together with your team on shared projects and
+                                        tasks</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card border-0 shadow-sm rounded-3 h-100">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-start">
+                                <div class="rounded-3 p-3 me-3"
+                                    style="background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%);">
+                                    <i class="fas fa-bullseye fa-2x" style="color: #166534;"></i>
+                                </div>
+                                <div>
+                                    <h6 class="fw-bold mb-2">Stay Focused</h6>
+                                    <p class="text-muted small mb-0">Keep your team aligned on project goals and
+                                        deliverables</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

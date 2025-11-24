@@ -1,0 +1,67 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ project.name }} - CheckBuddy{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h2 class="fw-bold">{{ project.name }}</h2>
+            <p class="text-muted">{{ project.description|default:"No description provided." }}</p>
+        </div>
+        <div>
+            <a href="{% url 'edit_project' project.id %}" class="btn btn-outline-secondary me-2"><i
+                    class="fas fa-pencil-alt"></i> Edit</a>
+            <a href="{% url 'delete_project' project.id %}" class="btn btn-outline-danger"><i class="fas fa-trash"></i>
+                Delete</a>
+        </div>
+    </div>
+
+    <div class="card shadow-sm border-0">
+        <div class="card-header bg-white py-3">
+            <h5 class="mb-0 fw-bold">Tasks in this Project</h5>
+        </div>
+        <div class="card-body">
+            {% if tasks %}
+            {% for task in tasks %}
+            <div class="task-item priority-{{ task.priority|lower }} border-bottom py-3">
+                <div class="d-flex align-items-center justify-content-between">
+                    <div class="d-flex align-items-center">
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" value="" id="task{{ task.id }}">
+                        </div>
+                        <div class="ms-3">
+                            <h6 class="mb-0 fw-bold"><a href="{% url 'task_detail' task.id %}"
+                                    class="text-decoration-none text-dark">{{ task.title }}</a></h6>
+                            <small class="text-muted">Due: {{ task.due_date|date:"M d, Y"|default_if_none:"No date"
+                                }}</small>
+                        </div>
+                    </div>
+                    <div>
+                        {% if task.is_overdue %}
+                        <span class="badge bg-danger text-white border">Overdue</span>
+                        {% else %}
+                        <span class="badge bg-{{ task.status|lower|cut:' ' }} text-dark border">
+                            {% if task.status == 'TODO' %}To Do
+                            {% elif task.status == 'IN_PROGRESS' %}In Progress
+                            {% else %}Done{% endif %}
+                        </span>
+                        {% endif %}
+                        <a href="{% url 'edit_task' task.id %}" class="btn btn-sm btn-link text-secondary"><i
+                                class="fas fa-pencil-alt"></i></a>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+            {% else %}
+            <p class="text-muted text-center py-4">No tasks in this project yet.</p>
+            {% endif %}
+        </div>
+    </div>
+
+    <div class="mt-4">
+        <a href="{% url 'dashboard' %}" class="btn btn-link text-decoration-none"><i class="fas fa-arrow-left"></i> Back
+            to Dashboard</a>
+    </div>
+</div>
+{% endblock %}

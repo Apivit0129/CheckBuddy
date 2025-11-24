@@ -1,0 +1,45 @@
+/* Dashboard Styles */
+.hover-lift {
+    transition: all 0.3s ease;
+}
+
+.hover-lift:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0.5rem 2rem rgba(0, 0, 0, 0.15) !important;
+}
+
+.task-item {
+    transition: all 0.2s ease;
+}
+
+.task-item:hover {
+    background-color: #f8f9fa;
+}
+
+.task-checkbox {
+    width: 20px;
+    height: 20px;
+    border-radius: 6px;
+}
+
+.form-check-input:checked {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.project-progress {
+    width: 100px;
+    height: 6px;
+}
+
+.project-progress .progress-bar {
+    background: var(--primary-color);
+}
+
+.stat-icon-bg {
+    background: rgba(0, 196, 204, 0.1);
+}
+
+.stat-icon-primary {
+    color: var(--primary-color);
+}
